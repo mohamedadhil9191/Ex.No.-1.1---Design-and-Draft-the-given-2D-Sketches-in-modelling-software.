@@ -11,7 +11,7 @@ To sketch the given drawing with dimensions using fusion 360 tool.
   3. 16 GB of RAM (integrated graphics recommend 2 GB or more)
   4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
   
-## PROCEDURE
+## PROCEDURE.
 
 1.	Open new file and then select sketch icon.
 2.	Select the plane for sketching. 
